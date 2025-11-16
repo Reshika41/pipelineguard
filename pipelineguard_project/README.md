@@ -71,17 +71,4 @@ pipelineguard_project/
    - `What is the status of pipeline nightly_snowflake_load?`
    - `Check logs for run_002`
 
-## Next steps (for your capstone)
 
-For the competition, you can extend this project by:
-
-- Adding more agents (e.g. diagnostic_agent, optimizer_agent).
-- Adding more tools (e.g. a simple cost calculator or error classifier).
-- Adding a small memory/json file that stores past incidents.
-- Describing your architecture and choices in the Kaggle writeup.
-
-This minimal project is a valid starting point that already demonstrates:
-- Use of Gemini via ADK
-- A root agent that calls a sub-agent via `AgentTool`
-- Custom Python tools wrapped with `FunctionTool`
-```
