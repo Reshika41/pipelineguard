@@ -1,0 +1,1 @@
+ERROR: Snowflake query failed with OUT_OF_MEMORY error on warehouse WH_XL.\nHINT: Consider reducing batch size or increasing warehouse size.\n
